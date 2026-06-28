@@ -1,0 +1,4 @@
+torch= 2.2.0+cu121
+cuda= True
+gpu= NVIDIA GeForce RTX 4090
+transformers= 4.41.2
